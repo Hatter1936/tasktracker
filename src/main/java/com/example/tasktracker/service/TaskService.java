@@ -99,8 +99,7 @@ public class TaskService {
       return 0.0;
     }
     long doneCount = tasks.stream().filter(Task::isDone).count();
-    return doneCount * 100.0 / tasks.size();
-  }
+    return (double) doneCount / tasks.size();  }
 
   /**
    * Возвращает средний приоритет задач.
